@@ -1,0 +1,4 @@
+@EndUserText.label: 'service Defination - CUATOMER UI'
+define service ZUI_CUSTOMER {
+  expose ZC_CUSTOMER as Customer;
+}
